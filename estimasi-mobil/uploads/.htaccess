@@ -1,0 +1,8 @@
+# Disable PHP execution in uploads directory
+<FilesMatch "\.(php|php[0-9]+)$">
+  Require all denied
+</FilesMatch>
+
+# Extra protection
+php_flag engine off
+Options -ExecCGI
